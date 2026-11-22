@@ -13,6 +13,9 @@ export default function Home() {
         <h3 className="self-center rounded-md bg-blue-600 px-4 py-2 text-center text-xl font-semibold tracking-tight text-red-500">
           for maintaining streak
         </h3>
+        <p className="w-full text-center text-lg text-zinc-600 dark:text-zinc-400">
+          for streak
+        </p>
         <Image
           className="dark:invert"
           src="/next.svg"
