@@ -16,6 +16,9 @@ export default function Home() {
         <p className="w-full text-center text-lg text-zinc-600 dark:text-zinc-400">
           for streak
         </p>
+        <p className="w-full text-center text-lg text-zinc-600 dark:text-zinc-400">
+          for the streak
+        </p>
         <Image
           className="dark:invert"
           src="/next.svg"
