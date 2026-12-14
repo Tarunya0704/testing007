@@ -1,1 +1,1 @@
-fopr the streak 
+for the streak 
